@@ -1,0 +1,9 @@
+streamlit
+torch
+ultralytics
+opencv-python-headless
+numpy
+pandas
+pygame
+scikit-learn
+gdown
